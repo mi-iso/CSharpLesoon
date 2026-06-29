@@ -60,3 +60,4 @@ Console.WriteLine("合計金額は" + sum + "円です");
  *小数を出力したい場合はdoubleを使う
  */
 
+Console.WriteLine("GitHubtテスト");
